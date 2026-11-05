@@ -92,4 +92,4 @@ tags:
 ## Related topics
 
 - [Feature Extraction](https://mlpapers.org/feature-extraction/)
-- [Models](https://mlpapers.org/models/)
+- [Modeling](https://mlpapers.org/models/)
