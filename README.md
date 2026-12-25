@@ -8,6 +8,8 @@ tags:
 
 # Clustering
 
+A cluster might be a group near one prototype, a region of high density or a community in a graph. The choice of representation, distance and evaluation criterion determines which of these structures a method can recover.
+
 🔒 Full text at this link requires payment or institutional access. Unmarked links may be unchecked.
 
 ## Overviews
